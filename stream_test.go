@@ -3,7 +3,7 @@ package aisdk_test
 import (
 	"testing"
 
-	"github.com/coder/aisdk-go"
+	"github.com/openagent-md/aisdk-go"
 	"github.com/stretchr/testify/require"
 )
 

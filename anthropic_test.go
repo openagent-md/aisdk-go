@@ -12,7 +12,7 @@ import (
 	"github.com/anthropics/anthropic-sdk-go"
 	"github.com/anthropics/anthropic-sdk-go/option"
 	"github.com/anthropics/anthropic-sdk-go/packages/ssestream"
-	"github.com/coder/aisdk-go"
+	"github.com/openagent-md/aisdk-go"
 	"github.com/stretchr/testify/require"
 )
 

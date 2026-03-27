@@ -7,7 +7,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/coder/aisdk-go"
+	"github.com/openagent-md/aisdk-go"
 	"github.com/stretchr/testify/require"
 	"google.golang.org/genai"
 )

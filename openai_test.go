@@ -8,7 +8,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/coder/aisdk-go"
+	"github.com/openagent-md/aisdk-go"
 	"github.com/openai/openai-go"
 	"github.com/openai/openai-go/option"
 
